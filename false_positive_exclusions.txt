@@ -1,9 +1,7 @@
-APClips
 Airliners
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -39,11 +37,9 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
