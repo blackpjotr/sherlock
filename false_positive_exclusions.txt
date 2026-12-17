@@ -4,6 +4,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
+Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -37,8 +39,9 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
+opennet
 phpRU
 social.tchncs.de
-xHamster
