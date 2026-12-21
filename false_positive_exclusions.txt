@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -11,7 +12,7 @@ Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
-GeeksforGeeks
+HackerRank
 Hashnode
 Hubski
 Instapaper
@@ -31,6 +32,7 @@ Shelf
 SlideShare
 Spotify
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
@@ -45,3 +47,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
