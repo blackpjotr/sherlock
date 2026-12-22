@@ -4,15 +4,14 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
-Blogger
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+F3.cool
 GaiaOnline
-HackerRank
+GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -22,6 +21,7 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -32,7 +32,6 @@ Shelf
 SlideShare
 Spotify
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
@@ -47,4 +46,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
