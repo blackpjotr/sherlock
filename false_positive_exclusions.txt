@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -32,6 +33,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Weebly
 Wikipedia
 YandexMusic
 authorSTREAM
